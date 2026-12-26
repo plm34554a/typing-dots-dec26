@@ -8,11 +8,13 @@ $MAKEFUN_OUTPUT_DIR, defaulting to /output.
 import os
 from pathlib import Path
 
-# Revised for a cleaner landing: the vanished dots, the saved dumpling,
-# and a punchline that answers the waiting instead of the message.
+# Revised after testing variants for length and rhythm: "danced, then
+# vanished" gives the dots a beat of hope, the chipped plate makes the
+# saved dumpling a specific, personal image, and the short final clause
+# lands the punchline harder than the earlier 129-character draft.
 LINE = (
-    "When the dots vanished, I ate the last cold dumpling I'd saved "
-    "for their reply — the only thing that got answered was my stomach."
+    "Three dots danced, then vanished. I ate the last cold dumpling "
+    "on the chipped plate I'd saved for their reply; only my stomach answered."
 )
 
 assert len(LINE) <= 140, f"one-liner is {len(LINE)} characters, over the 140 limit"
